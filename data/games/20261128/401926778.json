@@ -7,6 +7,44 @@
  "break_via": "STATUS_HALFTIME",
  "date_key": "20261128",
  "event_id": "401926778",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 30,
+    "3pm": 8,
+    "fg_pct": 26.56,
+    "fga": 64,
+    "fgm": 17,
+    "fta": 6,
+    "ftm": 3
+   },
+   "home": {
+    "3pa": 27,
+    "3pm": 7,
+    "fg_pct": 48.75,
+    "fga": 80,
+    "fgm": 39,
+    "fta": 12,
+    "ftm": 10
+   }
+  },
+  "linescores": {
+   "away": [
+    "19",
+    "26"
+   ],
+   "home": [
+    "42",
+    "53"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "45",
+   "home": "95"
+  },
+  "t": "2026-11-28T23:41:13+00:00"
+ },
  "halftime": {
   "box_1h": {
    "away": {
@@ -322,6 +360,17 @@
    },
    "status": "STATUS_IN_PROGRESS",
    "t": "2026-11-28T23:35:13+00:00"
+  },
+  {
+   "clock": "2:32",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "40",
+    "home": "92"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-28T23:38:13+00:00"
   }
  ],
  "start": "2026-11-28T22:00Z"
