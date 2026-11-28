@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "PQC",
+  "id": "2491",
+  "name": "Paul Quinn Tigers"
+ },
+ "date_key": "20261128",
+ "event_id": "401928797",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 25,
+    "3pm": 12,
+    "fg_pct": 40.74,
+    "fga": 54,
+    "fgm": 22,
+    "fta": 7,
+    "ftm": 5
+   },
+   "home": {
+    "3pa": 19,
+    "3pm": 4,
+    "fg_pct": 48.08,
+    "fga": 52,
+    "fgm": 25,
+    "fta": 30,
+    "ftm": 19
+   }
+  },
+  "linescores": {
+   "away": [
+    "38",
+    "23"
+   ],
+   "home": [
+    "34",
+    "39"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "61",
+   "home": "73"
+  },
+  "t": "2026-11-28T22:29:13+00:00"
+ },
+ "home": {
+  "abbr": "SHSU",
+  "id": "2534",
+  "name": "Sam Houston Bearkats"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T20:30Z"
+}

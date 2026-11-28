@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "IUC",
+  "id": "130262",
+  "name": "IU Columbus Crimson Pride"
+ },
+ "date_key": "20261128",
+ "event_id": "401927379",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 15,
+    "3pm": 2,
+    "fg_pct": 35.85,
+    "fga": 53,
+    "fgm": 19,
+    "fta": 1,
+    "ftm": 1
+   },
+   "home": {
+    "3pa": 35,
+    "3pm": 13,
+    "fg_pct": 56.25,
+    "fga": 64,
+    "fgm": 36,
+    "fta": 12,
+    "ftm": 6
+   }
+  },
+  "linescores": {
+   "away": [
+    "21",
+    "20"
+   ],
+   "home": [
+    "47",
+    "44"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "41",
+   "home": "91"
+  },
+  "t": "2026-11-28T22:23:14+00:00"
+ },
+ "home": {
+  "abbr": "INST",
+  "id": "282",
+  "name": "Indiana State Sycamores"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T18:00Z"
+}

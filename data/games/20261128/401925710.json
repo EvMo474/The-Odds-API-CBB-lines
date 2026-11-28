@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "CTON",
+  "id": "126954",
+  "name": "Clinton Golden Bears"
+ },
+ "date_key": "20261128",
+ "event_id": "401925710",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 22,
+    "3pm": 6,
+    "fg_pct": 41.67,
+    "fga": 60,
+    "fgm": 25,
+    "fta": 16,
+    "ftm": 12
+   },
+   "home": {
+    "3pa": 33,
+    "3pm": 7,
+    "fg_pct": 51.35,
+    "fga": 74,
+    "fgm": 38,
+    "fta": 32,
+    "ftm": 24
+   }
+  },
+  "linescores": {
+   "away": [
+    "36",
+    "32"
+   ],
+   "home": [
+    "47",
+    "60"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "68",
+   "home": "107"
+  },
+  "t": "2026-11-28T22:23:14+00:00"
+ },
+ "home": {
+  "abbr": "WIN",
+  "id": "2737",
+  "name": "Winthrop Eagles"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T19:00Z"
+}

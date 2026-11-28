@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "KCU",
+  "id": "3077",
+  "name": "Kentucky Christian Knights"
+ },
+ "date_key": "20261128",
+ "event_id": "401926734",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 25,
+    "3pm": 5,
+    "fg_pct": 43.28,
+    "fga": 67,
+    "fgm": 29,
+    "fta": 3,
+    "ftm": 2
+   },
+   "home": {
+    "3pa": 27,
+    "3pm": 15,
+    "fg_pct": 65.62,
+    "fga": 64,
+    "fgm": 42,
+    "fta": 11,
+    "ftm": 9
+   }
+  },
+  "linescores": {
+   "away": [
+    "36",
+    "29"
+   ],
+   "home": [
+    "56",
+    "52"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "65",
+   "home": "108"
+  },
+  "t": "2026-11-28T22:23:15+00:00"
+ },
+ "home": {
+  "abbr": "UTM",
+  "id": "2630",
+  "name": "UT Martin Skyhawks"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T20:00Z"
+}

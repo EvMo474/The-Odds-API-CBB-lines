@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "SWCU",
+  "id": "3238",
+  "name": "Southwestern Christian U Eagles"
+ },
+ "date_key": "20261128",
+ "event_id": "401917920",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 41,
+    "3pm": 14,
+    "fg_pct": 41.94,
+    "fga": 62,
+    "fgm": 26,
+    "fta": 4,
+    "ftm": 2
+   },
+   "home": {
+    "3pa": 28,
+    "3pm": 9,
+    "fg_pct": 65.28,
+    "fga": 72,
+    "fgm": 47,
+    "fta": 23,
+    "ftm": 17
+   }
+  },
+  "linescores": {
+   "away": [
+    "40",
+    "28"
+   ],
+   "home": [
+    "60",
+    "60"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "68",
+   "home": "120"
+  },
+  "t": "2026-11-28T22:23:15+00:00"
+ },
+ "home": {
+  "abbr": "CARK",
+  "id": "2110",
+  "name": "Central Arkansas Bears"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T19:00Z"
+}
