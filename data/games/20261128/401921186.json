@@ -4,6 +4,48 @@
   "id": "2083",
   "name": "Bucknell Bison"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -13.5,
+    "total": 146.5
+   },
+   "betonlineag": {
+    "spread": -14.0,
+    "total": 146.5
+   },
+   "betrivers": {
+    "spread": -13.5,
+    "total": 147.5
+   },
+   "circasports": {
+    "spread": -13.5,
+    "total": 147.0
+   },
+   "draftkings": {
+    "spread": -13.5,
+    "total": 146.5
+   },
+   "fanatics": {
+    "spread": -13.5,
+    "total": 146.0
+   },
+   "fanduel": {
+    "spread": -13.5,
+    "total": 145.5
+   },
+   "lowvig": {
+    "spread": -14.0,
+    "total": 146.5
+   },
+   "williamhill_us": {
+    "spread": -13.5,
+    "total": 146.5
+   }
+  },
+  "odds_event_id": "c70f9b950cddeb76de0d3c88022fc5b6",
+  "t": "2026-11-28T22:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401921186",
  "home": {

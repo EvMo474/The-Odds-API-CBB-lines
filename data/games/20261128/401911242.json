@@ -4,6 +4,52 @@
   "id": "2678",
   "name": "VMI Keydets"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "betonlineag": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "betrivers": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "betus": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "circasports": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "draftkings": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "fanatics": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "fanduel": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "lowvig": {
+    "spread": -14.5,
+    "total": 149.5
+   },
+   "williamhill_us": {
+    "spread": -14.0,
+    "total": 149.5
+   }
+  },
+  "odds_event_id": "a7e275b0f34afb8919e072cfe61a7c2e",
+  "t": "2026-11-28T22:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401911242",
  "home": {
