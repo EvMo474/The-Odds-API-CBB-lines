@@ -4,6 +4,48 @@
   "id": "2502",
   "name": "Portland State Vikings"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -6.5,
+    "total": 156.5
+   },
+   "betonlineag": {
+    "spread": -6.0,
+    "total": 156.5
+   },
+   "betrivers": {
+    "spread": -6.5,
+    "total": 155.5
+   },
+   "betus": {
+    "spread": -6.5,
+    "total": 156.5
+   },
+   "circasports": {
+    "spread": -6.5,
+    "total": 155.5
+   },
+   "draftkings": {
+    "spread": -6.5,
+    "total": 156.5
+   },
+   "fanatics": {
+    "spread": -6.5,
+    "total": 156.0
+   },
+   "fanduel": {
+    "spread": -6.5,
+    "total": 156.5
+   },
+   "lowvig": {
+    "spread": -6.0,
+    "total": 156.5
+   }
+  },
+  "odds_event_id": "675af2e2acc87f1c2e6733db1fae1e4e",
+  "t": "2026-11-28T23:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401920954",
  "home": {

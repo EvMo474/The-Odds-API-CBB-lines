@@ -4,6 +4,52 @@
   "id": "3101",
   "name": "Utah Tech Trailblazers"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -17.5,
+    "total": 164.5
+   },
+   "betonlineag": {
+    "spread": -17.5,
+    "total": 164.0
+   },
+   "betrivers": {
+    "spread": -17.5,
+    "total": 164.5
+   },
+   "betus": {
+    "spread": -17.5,
+    "total": 164.0
+   },
+   "circasports": {
+    "spread": -18.0,
+    "total": 164.5
+   },
+   "draftkings": {
+    "spread": -17.5,
+    "total": 164.5
+   },
+   "fanatics": {
+    "spread": -17.5,
+    "total": 164.5
+   },
+   "fanduel": {
+    "spread": -17.5,
+    "total": 164.5
+   },
+   "lowvig": {
+    "spread": -17.5,
+    "total": 164.0
+   },
+   "williamhill_us": {
+    "spread": -18.0,
+    "total": 164.0
+   }
+  },
+  "odds_event_id": "ac2865b89583a7cf6926af5af7862d83",
+  "t": "2026-11-28T23:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401917550",
  "home": {

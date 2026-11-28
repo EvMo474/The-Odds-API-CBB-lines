@@ -4,6 +4,48 @@
   "id": "2065",
   "name": "Bethune-Cookman Wildcats"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -9.5,
+    "total": 146.5
+   },
+   "betonlineag": {
+    "spread": -9.0,
+    "total": 146.5
+   },
+   "betrivers": {
+    "spread": -9.5,
+    "total": 146.5
+   },
+   "circasports": {
+    "spread": -9.0,
+    "total": 146.0
+   },
+   "draftkings": {
+    "spread": -9.5,
+    "total": 146.5
+   },
+   "fanatics": {
+    "spread": -9.5,
+    "total": 146.5
+   },
+   "fanduel": {
+    "spread": -9.5,
+    "total": 146.5
+   },
+   "lowvig": {
+    "spread": -9.0,
+    "total": 146.5
+   },
+   "williamhill_us": {
+    "spread": -9.0,
+    "total": 146.5
+   }
+  },
+  "odds_event_id": "72a6c6f2d7b437d489d489b8850db58a",
+  "t": "2026-11-28T23:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401921065",
  "home": {
