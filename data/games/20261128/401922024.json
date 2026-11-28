@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "APU",
+  "id": "5305",
+  "name": "Azusa Pacific Cougars"
+ },
+ "date_key": "20261128",
+ "event_id": "401922024",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 27,
+    "3pm": 7,
+    "fg_pct": 30.36,
+    "fga": 56,
+    "fgm": 17,
+    "fta": 24,
+    "ftm": 18
+   },
+   "home": {
+    "3pa": 21,
+    "3pm": 9,
+    "fg_pct": 50.0,
+    "fga": 58,
+    "fgm": 29,
+    "fta": 43,
+    "ftm": 35
+   }
+  },
+  "linescores": {
+   "away": [
+    "36",
+    "23"
+   ],
+   "home": [
+    "42",
+    "60"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "59",
+   "home": "102"
+  },
+  "t": "2026-11-28T23:02:13+00:00"
+ },
+ "home": {
+  "abbr": "IDST",
+  "id": "304",
+  "name": "Idaho State Bengals"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-28T21:00Z"
+}
