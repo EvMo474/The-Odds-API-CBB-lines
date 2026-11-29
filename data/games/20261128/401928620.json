@@ -75,6 +75,26 @@
    "n_events": 62,
    "t": "2026-11-29T00:17:13+00:00",
    "unmatched": true
+  },
+  {
+   "closest": "Morehead St Eagles @ East Tennessee St Buccaneers",
+   "credits_left": "27824",
+   "events_list_match": 0.53,
+   "events_list_n": 62,
+   "match": 0.53,
+   "n_events": 62,
+   "t": "2026-11-29T00:20:13+00:00",
+   "unmatched": true
+  },
+  {
+   "closest": "Morehead St Eagles @ East Tennessee St Buccaneers",
+   "credits_left": "27822",
+   "events_list_match": 0.53,
+   "events_list_n": 62,
+   "match": 0.53,
+   "n_events": 62,
+   "t": "2026-11-29T00:23:13+00:00",
+   "unmatched": true
   }
  ],
  "odds_ticks": [
@@ -113,6 +133,30 @@
    },
    "status": "STATUS_HALFTIME",
    "t": "2026-11-29T00:17:13+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "25",
+    "home": "43"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T00:20:13+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "25",
+    "home": "43"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T00:23:13+00:00"
   }
  ],
  "start": "2026-11-28T23:30Z"
