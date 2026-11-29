@@ -4,6 +4,44 @@
   "id": "284",
   "name": "Stonehill Skyhawks"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -28.5,
+    "total": 149.5
+   },
+   "betonlineag": {
+    "spread": -28.0,
+    "total": 149.0
+   },
+   "betrivers": {
+    "spread": -28.5,
+    "total": 149.5
+   },
+   "circasports": {
+    "spread": -28.0,
+    "total": 149.0
+   },
+   "draftkings": {
+    "spread": -28.5,
+    "total": 149.5
+   },
+   "fanduel": {
+    "spread": -28.5,
+    "total": 149.5
+   },
+   "lowvig": {
+    "spread": -28.0,
+    "total": 149.0
+   },
+   "williamhill_us": {
+    "spread": -28.0,
+    "total": 149.5
+   }
+  },
+  "odds_event_id": "ec961e773c72348f784ad65dd8fd83a3",
+  "t": "2026-11-29T00:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401919851",
  "home": {
