@@ -1,0 +1,97 @@
+{
+ "away": {
+  "abbr": "PONT",
+  "id": "2932",
+  "name": "Point Skyhawks"
+ },
+ "break_via": "STATUS_HALFTIME",
+ "date_key": "20261129",
+ "event_id": "401926754",
+ "halftime": {
+  "box_1h": {
+   "away": {
+    "3pa": 13,
+    "3pm": 3,
+    "fg_pct": 33.33,
+    "fga": 33,
+    "fgm": 11,
+    "fta": 10,
+    "ftm": 9
+   },
+   "home": {
+    "3pa": 21,
+    "3pm": 6,
+    "fg_pct": 45.95,
+    "fga": 37,
+    "fgm": 17,
+    "fta": 11,
+    "ftm": 8
+   }
+  },
+  "raw_pickcenter": [],
+  "raw_summary_odds": [],
+  "score": {
+   "away": "34",
+   "home": "48"
+  },
+  "summary_odds": [],
+  "summary_pickcenter": [],
+  "t": "2026-11-29T22:49:38+00:00"
+ },
+ "halftime_first_seen": "2026-11-29T22:49:38+00:00",
+ "home": {
+  "abbr": "SAM",
+  "id": "2535",
+  "name": "Samford Bulldogs"
+ },
+ "neutral_site": false,
+ "odds_api_ticks": [
+  {
+   "closest": "Iona Gaels @ Bryant Bulldogs",
+   "credits_left": "27728",
+   "events_list_match": 0.49,
+   "events_list_n": 28,
+   "match": 0.49,
+   "n_events": 28,
+   "t": "2026-11-29T22:49:38+00:00",
+   "unmatched": true
+  },
+  {
+   "closest": "Iona Gaels @ Bryant Bulldogs",
+   "credits_left": "27726",
+   "events_list_match": 0.49,
+   "events_list_n": 28,
+   "match": 0.49,
+   "n_events": 28,
+   "t": "2026-11-29T22:52:38+00:00",
+   "unmatched": true
+  }
+ ],
+ "odds_ticks": [
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "34",
+    "home": "48"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T22:49:38+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "34",
+    "home": "48"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T22:52:38+00:00"
+  }
+ ],
+ "start": "2026-11-29T22:00Z"
+}
