@@ -4,6 +4,52 @@
   "id": "2351",
   "name": "Loyola Marymount Lions"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -2.5,
+    "total": 153.5
+   },
+   "betonlineag": {
+    "spread": -2.5,
+    "total": 153.0
+   },
+   "betrivers": {
+    "spread": -2.5,
+    "total": 153.5
+   },
+   "betus": {
+    "spread": -2.5,
+    "total": 153.5
+   },
+   "circasports": {
+    "spread": -2.0,
+    "total": 153.5
+   },
+   "draftkings": {
+    "spread": -2.5,
+    "total": 153.5
+   },
+   "fanatics": {
+    "spread": -2.5,
+    "total": 153.0
+   },
+   "fanduel": {
+    "spread": -1.5,
+    "total": 153.5
+   },
+   "lowvig": {
+    "spread": -2.5,
+    "total": 153.0
+   },
+   "williamhill_us": {
+    "spread": -2.5,
+    "total": 153.0
+   }
+  },
+  "odds_event_id": "8774d47b06a3896ee110309106803f1a",
+  "t": "2026-11-29T02:59:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401917551",
  "home": {
