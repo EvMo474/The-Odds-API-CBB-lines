@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "MITC",
+  "id": "108838",
+  "name": "Mitchell Mariners"
+ },
+ "date_key": "20261129",
+ "event_id": "401929036",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 29,
+    "3pm": 7,
+    "fg_pct": 28.57,
+    "fga": 70,
+    "fgm": 20,
+    "fta": 2,
+    "ftm": 2
+   },
+   "home": {
+    "3pa": 18,
+    "3pm": 3,
+    "fg_pct": 56.45,
+    "fga": 62,
+    "fgm": 35,
+    "fta": 15,
+    "ftm": 11
+   }
+  },
+  "linescores": {
+   "away": [
+    "19",
+    "30"
+   ],
+   "home": [
+    "46",
+    "38"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "49",
+   "home": "84"
+  },
+  "t": "2026-11-29T22:28:39+00:00"
+ },
+ "home": {
+  "abbr": "NHVN",
+  "id": "2441",
+  "name": "New Haven Chargers"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-29T18:00Z"
+}

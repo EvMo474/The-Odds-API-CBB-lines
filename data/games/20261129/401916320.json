@@ -4,6 +4,47 @@
   "id": "288",
   "name": "Lipscomb Bisons"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "total": 162.5
+   },
+   "betonlineag": {
+    "spread": -26.0,
+    "total": 163.0
+   },
+   "betrivers": {
+    "spread": -25.5,
+    "total": 161.5
+   },
+   "circasports": {
+    "spread": -26.0,
+    "total": 163.0
+   },
+   "draftkings": {
+    "spread": -25.5,
+    "total": 162.5
+   },
+   "fanatics": {
+    "spread": -25.5,
+    "total": 163.0
+   },
+   "fanduel": {
+    "spread": -26.5,
+    "total": 162.5
+   },
+   "lowvig": {
+    "spread": -26.0,
+    "total": 163.0
+   },
+   "williamhill_us": {
+    "spread": -26.5,
+    "total": 162.5
+   }
+  },
+  "odds_event_id": "33df35f47bd149098cd898b120c91ea5",
+  "t": "2026-11-29T22:31:38+00:00"
+ },
  "date_key": "20261129",
  "event_id": "401916320",
  "home": {
