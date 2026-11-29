@@ -4,6 +4,48 @@
   "id": "2569",
   "name": "South Carolina State Bulldogs"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -17.5,
+    "total": 142.5
+   },
+   "betonlineag": {
+    "spread": -17.5,
+    "total": 142.0
+   },
+   "betrivers": {
+    "spread": -17.5,
+    "total": 141.5
+   },
+   "circasports": {
+    "spread": -17.5,
+    "total": 141.5
+   },
+   "draftkings": {
+    "spread": -17.5,
+    "total": 142.5
+   },
+   "fanatics": {
+    "spread": -17.5,
+    "total": 141.5
+   },
+   "fanduel": {
+    "spread": -17.5,
+    "total": 141.5
+   },
+   "lowvig": {
+    "spread": -17.5,
+    "total": 142.0
+   },
+   "williamhill_us": {
+    "spread": -17.5,
+    "total": 142.0
+   }
+  },
+  "odds_event_id": "89d7f45fe31e4356f1089f7590e2f644",
+  "t": "2026-11-29T00:29:13+00:00"
+ },
  "date_key": "20261128",
  "event_id": "401925783",
  "home": {
