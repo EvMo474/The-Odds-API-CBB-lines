@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "CCSU",
+  "id": "2115",
+  "name": "Central Connecticut Blue Devils"
+ },
+ "date_key": "20261129",
+ "event_id": "401924764",
+ "home": {
+  "abbr": "FAIR",
+  "id": "2217",
+  "name": "Fairfield Stags"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "FAIR -8.5",
+    "home_spread": -8.5,
+    "provider": "DraftKings",
+    "raw_spread": -8.5,
+    "total": 133.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T19:00Z"
+}

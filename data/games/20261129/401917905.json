@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "WGA",
+  "id": "2698",
+  "name": "West Georgia Wolves"
+ },
+ "date_key": "20261129",
+ "event_id": "401917905",
+ "home": {
+  "abbr": "UPST",
+  "id": "2908",
+  "name": "South Carolina Upstate Spartans"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "UPST -1.5",
+    "home_spread": -1.5,
+    "provider": "DraftKings",
+    "raw_spread": -1.5,
+    "total": 149.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T19:00Z"
+}

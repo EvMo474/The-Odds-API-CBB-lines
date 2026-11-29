@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "EWU",
+  "id": "331",
+  "name": "Eastern Washington Eagles"
+ },
+ "date_key": "20261129",
+ "event_id": "401920722",
+ "home": {
+  "abbr": "WYO",
+  "id": "2751",
+  "name": "Wyoming Cowboys"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "WYO -12.5",
+    "home_spread": -12.5,
+    "provider": "DraftKings",
+    "raw_spread": -12.5,
+    "total": 150.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T20:00Z"
+}

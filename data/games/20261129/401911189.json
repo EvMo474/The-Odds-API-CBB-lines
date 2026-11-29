@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "MEM",
+  "id": "235",
+  "name": "Memphis Tigers"
+ },
+ "date_key": "20261129",
+ "event_id": "401911189",
+ "home": {
+  "abbr": "DAY",
+  "id": "2168",
+  "name": "Dayton Flyers"
+ },
+ "neutral_site": true,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "MEM -6.5",
+    "home_spread": 6.5,
+    "provider": "DraftKings",
+    "raw_spread": 6.5,
+    "total": 153.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T18:00Z"
+}

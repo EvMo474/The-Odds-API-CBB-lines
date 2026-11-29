@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "RICE",
+  "id": "242",
+  "name": "Rice Owls"
+ },
+ "date_key": "20261129",
+ "event_id": "401921098",
+ "home": {
+  "abbr": "ARST",
+  "id": "2032",
+  "name": "Arkansas State Red Wolves"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "ARST -6.5",
+    "home_spread": -6.5,
+    "provider": "DraftKings",
+    "raw_spread": -6.5,
+    "total": 170.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T19:00Z"
+}

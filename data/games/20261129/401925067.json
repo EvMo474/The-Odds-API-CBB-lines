@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "NICH",
+  "id": "2447",
+  "name": "Nicholls Colonels"
+ },
+ "date_key": "20261129",
+ "event_id": "401925067",
+ "home": {
+  "abbr": "TXST",
+  "id": "326",
+  "name": "Texas State Bobcats"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "TXST -20.5",
+    "home_spread": -20.5,
+    "provider": "DraftKings",
+    "raw_spread": -20.5,
+    "total": 142.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T22:00Z"
+}

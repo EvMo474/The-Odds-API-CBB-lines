@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "DART",
+  "id": "159",
+  "name": "Dartmouth Big Green"
+ },
+ "date_key": "20261129",
+ "event_id": "401920238",
+ "home": {
+  "abbr": "APP",
+  "id": "2026",
+  "name": "App State Mountaineers"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "APP -9.5",
+    "home_spread": -9.5,
+    "provider": "DraftKings",
+    "raw_spread": -9.5,
+    "total": 138.5
+   }
+  ],
+  "t": "2026-11-29T05:02:28+00:00"
+ },
+ "start": "2026-11-29T18:00Z"
+}
