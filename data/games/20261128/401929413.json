@@ -53,6 +53,28 @@
  },
  "date_key": "20261128",
  "event_id": "401929413",
+ "final": {
+  "box_full": {
+   "away": {},
+   "home": {}
+  },
+  "linescores": {
+   "away": [
+    "39",
+    "43"
+   ],
+   "home": [
+    "29",
+    "43"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "82",
+   "home": "72"
+  },
+  "t": "2026-11-29T01:02:13+00:00"
+ },
  "halftime": {
   "box_1h": {
    "away": {},
