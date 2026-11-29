@@ -53,6 +53,44 @@
  },
  "date_key": "20261128",
  "event_id": "401917550",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 30,
+    "3pm": 7,
+    "fg_pct": 30.3,
+    "fga": 66,
+    "fgm": 20,
+    "fta": 12,
+    "ftm": 5
+   },
+   "home": {
+    "3pa": 37,
+    "3pm": 10,
+    "fg_pct": 43.48,
+    "fga": 69,
+    "fgm": 30,
+    "fta": 11,
+    "ftm": 9
+   }
+  },
+  "linescores": {
+   "away": [
+    "27",
+    "25"
+   ],
+   "home": [
+    "28",
+    "51"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "52",
+   "home": "79"
+  },
+  "t": "2026-11-29T01:56:13+00:00"
+ },
  "flag": {
   "best_book": "betrivers",
   "best_line": -8.5,

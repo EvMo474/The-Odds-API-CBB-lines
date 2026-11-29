@@ -75,7 +75,7 @@
   "pre_home_spread": -28.5,
   "qualifies": false,
   "suspect": false,
-  "t": "2026-11-29T01:53:13+00:00",
+  "t": "2026-11-29T01:59:13+00:00",
   "win_zone": false,
   "win_zone_max": 2.0
  },
@@ -819,6 +819,80 @@
    "n_events": 56,
    "odds_event_id": "ec961e773c72348f784ad65dd8fd83a3",
    "t": "2026-11-29T01:53:13+00:00"
+  },
+  {
+   "books": {
+    "betmgm": {
+     "spread": -25.5,
+     "total": 142.5
+    },
+    "betrivers": {
+     "spread": -25.5,
+     "total": 142.5
+    },
+    "draftkings": {
+     "spread": -23.5,
+     "total": 142.5
+    },
+    "fanatics": {
+     "spread": -24.5,
+     "total": 142.5
+    },
+    "fanduel": {
+     "spread": -23.5,
+     "total": 143.5
+    },
+    "williamhill_us": {
+     "spread": -24.5,
+     "total": 143.5
+    }
+   },
+   "credits_left": "27778",
+   "draftkings_home_spread": -23.5,
+   "draftkings_total": 142.5,
+   "fanduel_home_spread": -23.5,
+   "fanduel_total": 143.5,
+   "match": 1.0,
+   "n_events": 56,
+   "odds_event_id": "ec961e773c72348f784ad65dd8fd83a3",
+   "t": "2026-11-29T01:56:14+00:00"
+  },
+  {
+   "books": {
+    "betmgm": {
+     "spread": -25.5,
+     "total": 142.5
+    },
+    "betrivers": {
+     "spread": -25.5,
+     "total": 142.5
+    },
+    "draftkings": {
+     "spread": -23.5,
+     "total": 142.5
+    },
+    "fanatics": {
+     "spread": -24.5,
+     "total": 142.5
+    },
+    "fanduel": {
+     "spread": -23.5,
+     "total": 143.5
+    },
+    "williamhill_us": {
+     "spread": -24.5,
+     "total": 143.5
+    }
+   },
+   "credits_left": "27776",
+   "draftkings_home_spread": -23.5,
+   "draftkings_total": 142.5,
+   "fanduel_home_spread": -23.5,
+   "fanduel_total": 143.5,
+   "match": 1.0,
+   "n_events": 56,
+   "odds_event_id": "ec961e773c72348f784ad65dd8fd83a3",
+   "t": "2026-11-29T01:59:13+00:00"
   }
  ],
  "odds_ticks": [
@@ -857,6 +931,30 @@
    },
    "status": "STATUS_HALFTIME",
    "t": "2026-11-29T01:53:13+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "27",
+    "home": "39"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T01:56:13+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "27",
+    "home": "39"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T01:59:13+00:00"
   }
  ],
  "pregame": {
