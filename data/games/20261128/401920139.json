@@ -7,6 +7,44 @@
  "break_via": "STATUS_HALFTIME",
  "date_key": "20261128",
  "event_id": "401920139",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 16,
+    "3pm": 4,
+    "fg_pct": 45.65,
+    "fga": 46,
+    "fgm": 21,
+    "fta": 30,
+    "ftm": 21
+   },
+   "home": {
+    "3pa": 21,
+    "3pm": 6,
+    "fg_pct": 40.0,
+    "fga": 45,
+    "fgm": 18,
+    "fta": 27,
+    "ftm": 19
+   }
+  },
+  "linescores": {
+   "away": [
+    "29",
+    "38"
+   ],
+   "home": [
+    "30",
+    "31"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "67",
+   "home": "61"
+  },
+  "t": "2026-11-29T00:14:13+00:00"
+ },
  "flag": {
   "best_book": "draftkings",
   "best_line": -3.5,
