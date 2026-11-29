@@ -49,8 +49,8 @@
  "date_key": "20261129",
  "event_id": "401916320",
  "flag": {
-  "best_book": "fanatics",
-  "best_line": 11.5,
+  "best_book": "williamhill_us",
+  "best_line": 15.5,
   "bucket": "Road Dog",
   "bucket_src": "close",
   "cold": "away",
@@ -60,7 +60,7 @@
    "draftkings": 20.5,
    "fanatics": 20.5,
    "fanduel": 20.5,
-   "williamhill_us": 20.5
+   "williamhill_us": 24.5
   },
   "cold_margin_1h": -9,
   "gap": 5.1,
@@ -70,13 +70,13 @@
    "draftkings": 11.5,
    "fanatics": 11.5,
    "fanduel": 11.5,
-   "williamhill_us": 11.5
+   "williamhill_us": 15.5
   },
   "neutral": false,
   "pre_home_spread": -25.5,
   "qualifies": false,
   "suspect": false,
-  "t": "2026-11-29T23:34:38+00:00",
+  "t": "2026-11-29T23:37:38+00:00",
   "win_zone": false,
   "win_zone_max": 2.0
  },
@@ -885,6 +885,42 @@
    "n_events": 17,
    "odds_event_id": "33df35f47bd149098cd898b120c91ea5",
    "t": "2026-11-29T23:34:38+00:00"
+  },
+  {
+   "books": {
+    "betmgm": {
+     "total": 159.5
+    },
+    "betrivers": {
+     "spread": -20.5,
+     "total": 161.5
+    },
+    "draftkings": {
+     "spread": -20.5,
+     "total": 162.5
+    },
+    "fanatics": {
+     "spread": -20.5,
+     "total": 161.5
+    },
+    "fanduel": {
+     "spread": -20.5,
+     "total": 161.5
+    },
+    "williamhill_us": {
+     "spread": -24.5,
+     "total": 160.5
+    }
+   },
+   "credits_left": "27706",
+   "draftkings_home_spread": -20.5,
+   "draftkings_total": 162.5,
+   "fanduel_home_spread": -20.5,
+   "fanduel_total": 161.5,
+   "match": 1.0,
+   "n_events": 17,
+   "odds_event_id": "33df35f47bd149098cd898b120c91ea5",
+   "t": "2026-11-29T23:37:38+00:00"
   }
  ],
  "odds_ticks": [
@@ -947,6 +983,29 @@
    },
    "status": "STATUS_HALFTIME",
    "t": "2026-11-29T23:34:38+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "34",
+    "home": "43"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-11-29T23:37:38+00:00"
+  },
+  {
+   "clock": "17:57",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "37",
+    "home": "49"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-29T23:40:38+00:00"
   }
  ],
  "pregame": {
