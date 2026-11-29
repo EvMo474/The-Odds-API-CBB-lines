@@ -267,6 +267,28 @@
    },
    "status": "STATUS_IN_PROGRESS",
    "t": "2026-11-29T23:22:38+00:00"
+  },
+  {
+   "clock": "7:59",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "36",
+    "home": "54"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-29T23:25:38+00:00"
+  },
+  {
+   "clock": "6:59",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "41",
+    "home": "56"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-29T23:28:38+00:00"
   }
  ],
  "start": "2026-11-29T22:00Z"
