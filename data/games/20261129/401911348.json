@@ -4,6 +4,48 @@
   "id": "2916",
   "name": "Incarnate Word Cardinals"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -30.5,
+    "total": 152.5
+   },
+   "betonlineag": {
+    "spread": -30.5,
+    "total": 152.5
+   },
+   "betrivers": {
+    "spread": -30.5,
+    "total": 151.5
+   },
+   "circasports": {
+    "spread": -30.5,
+    "total": 152.0
+   },
+   "draftkings": {
+    "spread": -30.5,
+    "total": 152.5
+   },
+   "fanatics": {
+    "spread": -30.5,
+    "total": 152.5
+   },
+   "fanduel": {
+    "spread": -30.5,
+    "total": 152.5
+   },
+   "lowvig": {
+    "spread": -30.5,
+    "total": 152.0
+   },
+   "williamhill_us": {
+    "spread": -30.5,
+    "total": 152.5
+   }
+  },
+  "odds_event_id": "b7e390fab133d61c3b77dc3d080068c1",
+  "t": "2026-11-30T00:58:38+00:00"
+ },
  "date_key": "20261129",
  "event_id": "401911348",
  "home": {
