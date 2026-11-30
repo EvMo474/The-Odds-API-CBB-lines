@@ -49,6 +49,44 @@
  },
  "date_key": "20261129",
  "event_id": "401911348",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 19,
+    "3pm": 8,
+    "fg_pct": 46.43,
+    "fga": 56,
+    "fgm": 26,
+    "fta": 13,
+    "ftm": 11
+   },
+   "home": {
+    "3pa": 28,
+    "3pm": 13,
+    "fg_pct": 53.33,
+    "fga": 60,
+    "fgm": 32,
+    "fta": 15,
+    "ftm": 14
+   }
+  },
+  "linescores": {
+   "away": [
+    "29",
+    "42"
+   ],
+   "home": [
+    "47",
+    "44"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "71",
+   "home": "91"
+  },
+  "t": "2026-11-30T03:04:38+00:00"
+ },
  "flag": {
   "best_book": "betmgm",
   "best_line": 13.5,
@@ -1075,6 +1113,17 @@
    },
    "status": "STATUS_IN_PROGRESS",
    "t": "2026-11-30T02:58:38+00:00"
+  },
+  {
+   "clock": "0:15",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "69",
+    "home": "91"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T03:01:38+00:00"
   }
  ],
  "pregame": {
