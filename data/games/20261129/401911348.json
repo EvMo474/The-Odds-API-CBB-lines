@@ -1069,6 +1069,61 @@
    },
    "status": "STATUS_IN_PROGRESS",
    "t": "2026-11-30T02:46:38+00:00"
+  },
+  {
+   "clock": "4:45",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "58",
+    "home": "81"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T02:49:38+00:00"
+  },
+  {
+   "clock": "4:00",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "60",
+    "home": "81"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T02:52:38+00:00"
+  },
+  {
+   "clock": "4:00",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "60",
+    "home": "81"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T02:55:38+00:00"
+  },
+  {
+   "clock": "1:43",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "66",
+    "home": "89"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T02:58:38+00:00"
+  },
+  {
+   "clock": "0:15",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "69",
+    "home": "91"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-11-30T03:01:38+00:00"
   }
  ],
  "pregame": {
