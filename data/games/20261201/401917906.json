@@ -4,6 +4,52 @@
   "id": "88",
   "name": "Southern Indiana Screaming Eagles"
  },
+ "closing": {
+  "books": {
+   "betmgm": {
+    "spread": -3.5,
+    "total": 148.5
+   },
+   "betonlineag": {
+    "spread": -3.5,
+    "total": 148.5
+   },
+   "betrivers": {
+    "spread": -3.5,
+    "total": 147.5
+   },
+   "betus": {
+    "spread": -3.5,
+    "total": 147.5
+   },
+   "circasports": {
+    "spread": -3.5,
+    "total": 147.0
+   },
+   "draftkings": {
+    "spread": -3.5,
+    "total": 147.5
+   },
+   "fanatics": {
+    "spread": -3.5,
+    "total": 147.5
+   },
+   "fanduel": {
+    "spread": -3.5,
+    "total": 147.5
+   },
+   "lowvig": {
+    "spread": -3.5,
+    "total": 148.5
+   },
+   "williamhill_us": {
+    "spread": -3.5,
+    "total": 147.5
+   }
+  },
+  "odds_event_id": "0a6251bbd1c02694ce071d2784338bbb",
+  "t": "2026-12-01T15:59:46+00:00"
+ },
  "date_key": "20261201",
  "event_id": "401917906",
  "home": {
