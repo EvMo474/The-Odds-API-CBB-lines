@@ -55,6 +55,26 @@
    "n_events": 52,
    "t": "2026-12-01T17:41:46+00:00",
    "unmatched": true
+  },
+  {
+   "closest": "Wisconsin Badgers @ Northwestern Wildcats",
+   "credits_left": "99982",
+   "events_list_match": 0.48,
+   "events_list_n": 52,
+   "match": 0.48,
+   "n_events": 52,
+   "t": "2026-12-01T17:44:46+00:00",
+   "unmatched": true
+  },
+  {
+   "closest": "Wisconsin Badgers @ Northwestern Wildcats",
+   "credits_left": "99980",
+   "events_list_match": 0.48,
+   "events_list_n": 52,
+   "match": 0.48,
+   "n_events": 52,
+   "t": "2026-12-01T17:47:46+00:00",
+   "unmatched": true
   }
  ],
  "odds_ticks": [
@@ -69,6 +89,30 @@
    },
    "status": "STATUS_HALFTIME",
    "t": "2026-12-01T17:41:46+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "20",
+    "home": "49"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-12-01T17:44:46+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "20",
+    "home": "49"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-12-01T17:47:46+00:00"
   }
  ],
  "start": "2026-12-01T17:00Z"
