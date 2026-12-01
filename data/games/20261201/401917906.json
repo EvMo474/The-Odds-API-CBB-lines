@@ -54,8 +54,8 @@
  "date_key": "20261201",
  "event_id": "401917906",
  "flag": {
-  "best_book": "fanatics",
-  "best_line": 2.5,
+  "best_book": "fanduel",
+  "best_line": -1.5,
   "bucket": "Road Dog",
   "bucket_src": "close",
   "cold": "away",
@@ -64,7 +64,6 @@
    "betmgm": 15.5,
    "betrivers": 15.5,
    "draftkings": 15.5,
-   "fanatics": 19.5,
    "fanduel": 15.5,
    "williamhill_us": 15.5
   },
@@ -75,7 +74,6 @@
    "betmgm": -1.5,
    "betrivers": -1.5,
    "draftkings": -1.5,
-   "fanatics": 2.5,
    "fanduel": -1.5,
    "williamhill_us": -1.5
   },
@@ -83,7 +81,7 @@
   "pre_home_spread": -3.5,
   "qualifies": true,
   "suspect": false,
-  "t": "2026-12-01T16:59:46+00:00",
+  "t": "2026-12-01T17:05:46+00:00",
   "win_zone": false,
   "win_zone_max": 2.0
  },
@@ -875,6 +873,72 @@
    "n_events": 52,
    "odds_event_id": "0a6251bbd1c02694ce071d2784338bbb",
    "t": "2026-12-01T16:59:46+00:00"
+  },
+  {
+   "books": {
+    "betmgm": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "betrivers": {
+     "spread": -15.5,
+     "total": 138.5
+    },
+    "draftkings": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "fanduel": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "williamhill_us": {
+     "spread": -15.5,
+     "total": 139.5
+    }
+   },
+   "credits_left": "99988",
+   "draftkings_home_spread": -15.5,
+   "draftkings_total": 139.5,
+   "fanduel_home_spread": -15.5,
+   "fanduel_total": 139.5,
+   "match": 1.0,
+   "n_events": 52,
+   "odds_event_id": "0a6251bbd1c02694ce071d2784338bbb",
+   "t": "2026-12-01T17:02:46+00:00"
+  },
+  {
+   "books": {
+    "betmgm": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "betrivers": {
+     "spread": -15.5,
+     "total": 138.5
+    },
+    "draftkings": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "fanduel": {
+     "spread": -15.5,
+     "total": 139.5
+    },
+    "williamhill_us": {
+     "spread": -15.5,
+     "total": 139.5
+    }
+   },
+   "credits_left": "99986",
+   "draftkings_home_spread": -15.5,
+   "draftkings_total": 139.5,
+   "fanduel_home_spread": -15.5,
+   "fanduel_total": 139.5,
+   "match": 1.0,
+   "n_events": 52,
+   "odds_event_id": "0a6251bbd1c02694ce071d2784338bbb",
+   "t": "2026-12-01T17:05:46+00:00"
   }
  ],
  "odds_ticks": [
@@ -913,6 +977,30 @@
    },
    "status": "STATUS_HALFTIME",
    "t": "2026-12-01T16:59:46+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "22",
+    "home": "39"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-12-01T17:02:46+00:00"
+  },
+  {
+   "clock": "0:00",
+   "odds": [],
+   "period": 1,
+   "raw": null,
+   "score": {
+    "away": "22",
+    "home": "39"
+   },
+   "status": "STATUS_HALFTIME",
+   "t": "2026-12-01T17:05:46+00:00"
   }
  ],
  "pregame": {
