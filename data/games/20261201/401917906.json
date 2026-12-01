@@ -1089,6 +1089,28 @@
    },
    "status": "STATUS_IN_PROGRESS",
    "t": "2026-12-01T17:29:46+00:00"
+  },
+  {
+   "clock": "9:39",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "44",
+    "home": "61"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-12-01T17:32:46+00:00"
+  },
+  {
+   "clock": "7:50",
+   "odds": [],
+   "period": 2,
+   "score": {
+    "away": "48",
+    "home": "65"
+   },
+   "status": "STATUS_IN_PROGRESS",
+   "t": "2026-12-01T17:35:46+00:00"
   }
  ],
  "pregame": {
