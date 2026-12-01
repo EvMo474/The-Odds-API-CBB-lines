@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "PITT",
+  "id": "221",
+  "name": "Pittsburgh Panthers"
+ },
+ "date_key": "20261201",
+ "event_id": "401909710",
+ "home": {
+  "abbr": "MIZ",
+  "id": "142",
+  "name": "Missouri Tigers"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "MIZ -7.5",
+    "home_spread": -7.5,
+    "provider": "DraftKings",
+    "raw_spread": -7.5,
+    "total": 151.5
+   }
+  ],
+  "t": "2026-12-01T11:59:47+00:00"
+ },
+ "start": "2026-12-02T00:00Z"
+}

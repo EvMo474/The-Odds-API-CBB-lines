@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "PSC",
+  "id": "596",
+  "name": "Peru State Bobcats"
+ },
+ "date_key": "20261130",
+ "event_id": "401921010",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 34,
+    "3pm": 9,
+    "fg_pct": 29.23,
+    "fga": 65,
+    "fgm": 19,
+    "fta": 13,
+    "ftm": 10
+   },
+   "home": {
+    "3pa": 31,
+    "3pm": 11,
+    "fg_pct": 57.14,
+    "fga": 70,
+    "fgm": 40,
+    "fta": 15,
+    "ftm": 11
+   }
+  },
+  "linescores": {
+   "away": [
+    "31",
+    "26"
+   ],
+   "home": [
+    "48",
+    "54"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "57",
+   "home": "102"
+  },
+  "t": "2026-12-01T11:59:47+00:00"
+ },
+ "home": {
+  "abbr": "KC",
+  "id": "140",
+  "name": "Kansas City Roos"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-12-01T01:00Z"
+}

@@ -1,0 +1,29 @@
+{
+ "away": {
+  "abbr": "TEX",
+  "id": "251",
+  "name": "Texas Longhorns"
+ },
+ "date_key": "20261201",
+ "event_id": "401906870",
+ "home": {
+  "abbr": "LOU",
+  "id": "97",
+  "name": "Louisville Cardinals"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "pregame": {
+  "odds": [
+   {
+    "details": "LOU -4.5",
+    "home_spread": -4.5,
+    "provider": "DraftKings",
+    "raw_spread": -4.5,
+    "total": 161.5
+   }
+  ],
+  "t": "2026-12-01T11:59:47+00:00"
+ },
+ "start": "2026-12-02T02:00Z"
+}

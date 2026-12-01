@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "CPC",
+  "id": "3164",
+  "name": "Central Penn Knights"
+ },
+ "date_key": "20261130",
+ "event_id": "401925633",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 19,
+    "3pm": 1,
+    "fg_pct": 21.28,
+    "fga": 47,
+    "fgm": 10,
+    "fta": 13,
+    "ftm": 6
+   },
+   "home": {
+    "3pa": 23,
+    "3pm": 11,
+    "fg_pct": 65.62,
+    "fga": 64,
+    "fgm": 42,
+    "fta": 14,
+    "ftm": 11
+   }
+  },
+  "linescores": {
+   "away": [
+    "13",
+    "14"
+   ],
+   "home": [
+    "60",
+    "46"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "27",
+   "home": "106"
+  },
+  "t": "2026-12-01T11:59:46+00:00"
+ },
+ "home": {
+  "abbr": "COPP",
+  "id": "2154",
+  "name": "Coppin State Eagles"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-12-01T00:00Z"
+}

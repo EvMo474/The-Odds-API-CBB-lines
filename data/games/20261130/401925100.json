@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "SWA",
+  "id": "2903",
+  "name": "Southwestern Adventist Knights"
+ },
+ "date_key": "20261130",
+ "event_id": "401925100",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 18,
+    "3pm": 3,
+    "fg_pct": 23.73,
+    "fga": 59,
+    "fgm": 14,
+    "fta": 10,
+    "ftm": 5
+   },
+   "home": {
+    "3pa": 18,
+    "3pm": 3,
+    "fg_pct": 45.07,
+    "fga": 71,
+    "fgm": 32,
+    "fta": 16,
+    "ftm": 12
+   }
+  },
+  "linescores": {
+   "away": [
+    "14",
+    "22"
+   ],
+   "home": [
+    "38",
+    "41"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "36",
+   "home": "79"
+  },
+  "t": "2026-12-01T11:59:46+00:00"
+ },
+ "home": {
+  "abbr": "AMCC",
+  "id": "357",
+  "name": "Texas A&M-Corpus Christi Islanders"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-11-30T17:00Z"
+}

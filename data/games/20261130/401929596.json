@@ -1,0 +1,55 @@
+{
+ "away": {
+  "abbr": "CHCC",
+  "id": "3134",
+  "name": "Champion Christian Tigers"
+ },
+ "date_key": "20261130",
+ "event_id": "401929596",
+ "final": {
+  "box_full": {
+   "away": {
+    "3pa": 37,
+    "3pm": 8,
+    "fg_pct": 36.49,
+    "fga": 74,
+    "fgm": 27,
+    "fta": 2,
+    "ftm": 2
+   },
+   "home": {
+    "3pa": 26,
+    "3pm": 9,
+    "fg_pct": 58.33,
+    "fga": 60,
+    "fgm": 35,
+    "fta": 16,
+    "ftm": 7
+   }
+  },
+  "linescores": {
+   "away": [
+    "26",
+    "38"
+   ],
+   "home": [
+    "40",
+    "46"
+   ]
+  },
+  "periods": 2,
+  "score": {
+   "away": "64",
+   "home": "86"
+  },
+  "t": "2026-12-01T11:59:46+00:00"
+ },
+ "home": {
+  "abbr": "MCN",
+  "id": "2377",
+  "name": "McNeese Cowboys"
+ },
+ "neutral_site": false,
+ "odds_ticks": [],
+ "start": "2026-12-01T00:30Z"
+}
